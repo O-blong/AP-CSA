@@ -22,7 +22,7 @@ public class App {
         System.out.println(Math.pow(6,3)); //static in another file
         System.out.println((int)(Math.random()*26) + 5);
 
-        int g = 6;
+        /*int g = 6;
         Rectangle r = new Rectangle();
         Rectangle r1 = new Rectangle(1,2);
         double w = r1.calcArea();
@@ -80,6 +80,14 @@ public class App {
         //it will 
 
         System.out.println(c11.toString());
-        System.out.println(c11);
+        System.out.println(c11);*/
+        
+        //New Code
+        Circle c5 = new Circle();
+        Circle c6 = new Circle();
+        c5.getArea(); //not static
+        Circle.getArea(c5);
+
+        c5.greaterArea(c6);
     }
 }

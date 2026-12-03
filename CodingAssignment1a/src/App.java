@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        Scanner s1 = new Scanner (System.in);
+       Scanner s1 = new Scanner (System.in);
         
         //Program one//
         System.out.println("What is your Username");
